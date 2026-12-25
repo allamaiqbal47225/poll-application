@@ -1,0 +1,12 @@
+li a {
+    color: #003b8e;
+    font-weight: bold;
+    font-size: 18px;
+}
+body {
+    background-color: #f4f7ff;
+    background-image: url("/static/polls/images/background.png.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
